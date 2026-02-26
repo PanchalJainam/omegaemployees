@@ -1,4 +1,3 @@
-import React from 'react'
 import Employee from '../pages/Employee'
 import notes from "../assets/notes.svg"
 import storage from "../assets/storage.svg";
